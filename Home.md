@@ -2,7 +2,7 @@
 
 Part of BioNLP-OST 2019
 
-
+# Important Dates
 
 # Tasks
 ### CRAFT Task 1: Structural Annotation
@@ -10,6 +10,9 @@ Part of BioNLP-OST 2019
 ### CRAFT Task 2: Concept Annotation
 
 ### CRAFT Task 3: Coreference Annotation
+
+# Contact Information
+
 
 # References
 
