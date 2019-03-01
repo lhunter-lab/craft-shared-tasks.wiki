@@ -13,11 +13,12 @@ Part of BioNLP-OST 2019
 * [Instruction for Participation](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Instructions-for-Participation)
 * [Result Submission Overview](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Result-Submission-Overview)
 * [Supporting Resources](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Supporting-Resources-Overview)
+* [Relevant References](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Relevant-References)
 
 # Contact Information
 
 
-# References
+
 
 
 
