@@ -16,6 +16,10 @@ The training data for this task consist of the already publicly released concept
 The testing data for this task consist of the concept annotation sets for 30 articles of the corpus that have not yet been publicly released.  These articles have been annotated in exactly the same ways as the publicly released annotations.
 
 # Additional Resources
+### Ontology Files
+
+Packaged along with the annotation sets for each ontology, we have included two OBO-format (.obo) ontologies.  (Documentation for the latest version of the OBO format is available at https://owlcollab.github.io/oboformat/doc/GO.format.obo-1_4.html.) One is the ontology as distributed by its developers, and the other is this ontology plus the OBO stanzas for that ontology’s extension classes that we have created. (The ontologies provided for the GO_MF annotations are somewhat different; see the GO_MF-specific comments.) Both are valid OBO-format files. Note that obsolete classes have not been used for any of the concept annotations, so these should be ignored when parsing an ontology file to extract information for dictionary construction by looking for “is_obsolete: true” lines within the OBO stanzas of the classes. Additional filtering is recommended when parsing the GO_BP, GO_CC, MOP, NCBITaxon and PR ontology files, detailed in their respective ontology-specific comment sections.
+
 
 # Evaluation Metric
 
