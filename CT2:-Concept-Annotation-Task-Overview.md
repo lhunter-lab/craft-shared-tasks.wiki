@@ -9,10 +9,11 @@ Additionally, for each of these ten ontologies, two annotation sets have been cr
 # Description of Data
 ### Training Data
 
-The training data consist of the already publicly released annotation sets for the 67 articles of the CRAFT Corpus v3, available at https://github.com/UCDenver-ccp/CRAFT/tree/master/ontology-concepts.
+The training data for this task consist of the already publicly released concept annotation sets for the 67 articles of the CRAFT Corpus v3, available at https://github.com/UCDenver-ccp/CRAFT/tree/master/ontology-concepts.
 
 ### Testing Data
 
+The training data for this task consist of the concept annotation sets for 30 articles of the corpus that have not yet been publicly released.  These articles have been annotated in exactly the same ways as the publicly released annotations.
 
 # Evaluation Metric
 
