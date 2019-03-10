@@ -22,7 +22,7 @@ Packaged along with the annotation sets for each ontology are the two OBO-format
 
 ### Unused Class Files
 
-
+For each core annotation set, there is a simple text file named unused_classes_for_X_annotations.txt, where X is one of the ontology namespace prefixes.  This is simply a text file of IDs of certain classes of the given ontology that were not used at all in the corresponding core annotation set.  This is __not__ an exhaustive listing of every class of the ontology that was not used in these annotations; rather, it lists certain classes that were not used either because we thought they were difficult to reliably use for concept annotation and/or for which extension classes were alternately created and used.  This is an important file to use when working with a core annotation set (see discussion in recommended usage subsection), and it also gives the user an idea of the concepts that are missing from that core annotation set.
 
 # Evaluation Metric
 
