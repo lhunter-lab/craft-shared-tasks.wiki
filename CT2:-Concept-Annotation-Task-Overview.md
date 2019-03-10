@@ -15,6 +15,8 @@ The training data for this task consist of the already publicly released concept
 
 The testing data for this task consist of the concept annotation sets for 30 articles of the corpus that have not yet been publicly released.  These articles have been annotated in exactly the same ways as the publicly released annotations.
 
+# Additional Resources
+
 # Evaluation Metric
 
 
