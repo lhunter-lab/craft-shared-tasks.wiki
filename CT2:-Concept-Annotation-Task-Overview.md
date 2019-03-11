@@ -28,7 +28,7 @@ The corresponding file that is important to use when working with a core+extensi
 
 ### Ontology-Specific Notes and Recommendations
 
-The participant is advised to read through the ontology-specific comments and recommendations at https://github.com/UCDenver-ccp/CRAFT/blob/master/ontology-concepts/README.md#ontology-specific-notes-and-recommendations.
+The participant is advised to read through the ontology-specific comments and recommendations at https://github.com/UCDenver-ccp/CRAFT/tree/master/ontology-concepts#ontology-specific-notes-and-recommendations.
 
 # Evaluation Metric
 
