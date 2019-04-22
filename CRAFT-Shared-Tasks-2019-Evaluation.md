@@ -3,7 +3,7 @@ This repository hosts code and scripts used for evaluation of the [CRAFT Shared 
 There are three ways one might use the code/scripts in this repository: 
 
 ### Option \#1: Evaluation via Docker (Recommended method)
-By far, the easiest way is to use the pre-built Docker container. The Docker container contains all dependencies for the evaluation scripts, the evaluation scripts themselves, and the CRAFT corpus. It is available on [DockerHub](), and instructions for how to use it are available on the [Evaluation via Docker]() wiki page.
+By far, the easiest way is to use the pre-built Docker container. The Docker container contains all dependencies for the evaluation scripts, the evaluation scripts themselves, and the CRAFT corpus. It is available on [DockerHub](), and instructions for how to use it are available on the [Evaluation via Docker](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Docker-(Recommended-Method)) wiki page.
 
 ### Option \#2: Build the Docker container locally
 The next easiest way to evaluate your files against CRAFT is to build the Docker container yourself. The [Building the CRAFT evaluation Docker container]() wiki page contains instructions for how to build the evaluation Docker container locally. Once it is built, please follow the instructions for [Evaluation via Docker]() to evaluate your results.
