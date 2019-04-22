@@ -8,7 +8,16 @@ Evaluating your system output using the pre-built Docker container is the recomm
 Once Docker is installed, you can evaluate your system output using the commands detailed below. The Docker container installed with the evaluation tools will be downloaded from [DockerHub]() the first time any of those commands are invoked.
 
 ## Evaluation of the Concept Annotation Task
+CA Task evaluation requires files in the BioNLP stand-off annotation format. Assuming files for the all documents in the CRAFT corpus are in the following directory: `/path/to/system/output/`, use the following command to evaluate your system against CRAFT:
+
+> docker run --rm -v /path/to/system/output:/test-data-files ccp/craft-eval:3.1.0_0 sh -c 'boot eval-concept-annotations'
 
 ## Evaluation of the Structural Annotation Task
+SA Task evaluation requires files in the CoNLL annotation format. Assuming files for the all documents in the CRAFT corpus are in the following directory: `/path/to/system/output/`, use the following command to evaluate your system against CRAFT:
+
+> docker run --rm -v /path/to/system/output:/test-data-files ccp/craft-eval:3.1.0_0 sh -c 'boot eval-dependency-parses'
 
 ## Evaluation of the Coreference Resolution Task
+CR Task evaluation requires files in the CoNLL-Coref 2011/12 annotation format. Assuming files for the all documents in the CRAFT corpus are in the following directory: `/path/to/system/output/`, use the following command to evaluate your system against CRAFT:
+
+> docker run --rm -v /path/to/system/output:/test-data-files ccp/craft-eval:3.1.0_0 sh -c 'boot eval-coreference'
