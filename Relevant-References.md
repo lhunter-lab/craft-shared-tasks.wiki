@@ -1,1 +1,0 @@
-# Relevant papers related to the CRAFT corpus
