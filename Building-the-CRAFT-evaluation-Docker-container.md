@@ -1,4 +1,4 @@
-This wiki page describes the steps required to build the CRAFT Shared Task Evaluation Docker container.
+This wiki page describes the steps required to build the CRAFT Shared Task Evaluation Docker container. **Note that building the Docker container should not be necessary as a pre-built container is available on [DockerHub]().**
 
 ## System Requirements
 * [Install Docker](https://www.docker.com/get-started)
