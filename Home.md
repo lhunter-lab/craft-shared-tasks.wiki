@@ -1,7 +1,6 @@
-# CRAFT Shared Task 2019
+# CRAFT Shared Task 2019 Evaluation
 This repository hosts code and scripts used for evaluation of the [CRAFT Shared Tasks 2019](https://sites.google.com/view/craft-shared-task-2019/home).
 
-## Evaluation
 There are three ways one might use the code/scripts in this repository: 
 
 ### Option \#1: Evaluation via Docker (Recommended method)
