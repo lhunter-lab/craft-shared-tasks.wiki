@@ -1,0 +1,51 @@
+
+**NOTE: Evaluation using extension classes is still under development. While the code will evaluate annotations using the extension classes, you will see many warnings indicating that some annotations have been excluded. Proper handling of the extension classes will be released in a future update.**
+
+### Expected Input Format
+CA Task evaluation requires files in the BioNLP stand-off annotation format. The evaluation code assumes that ontology concepts are stated as the annotation type, and are not connected to an annotation using the 'Normalization' N lines. e.g. an annotation for the CL concept for 'rod photoreceptors' should look like the following:
+> T3      CL:0000604 30862 30865;30875 30889      rod ... photoreceptors
+
+Note, that the example above is a discontinuous annotation comprised of two separate spans.
+
+### Expected Directory Structure
+For this task, annotations will be evaluated on a per-ontology basis, and files should be organized in directories named by the ontology for which they use. For example, submitting the following directory structure (rooted in the `concept_system_output/` directory) to the evaluation platform would result in evaluations of annotations for the CL, CL_EXT, and UBERON ontologies:
+
+> concept_system_output/ <br/>
+> concept_system_output/cl <br/>
+> concept_system_output/cl_ext <br/>
+> concept_system_output/UBERON
+
+The ontology keys, i.e. the names of the directories, must be one of the following:
+> CHEBI <br/>
+> CHEBI_EXT <br/>
+> CL <br/>
+> CL_EXT <br/>
+> GO_BP <br/>
+> GO_BP_EXT <br/>
+> GO_CC <br/>
+> GO_CC_EXT <br/>
+> GO_MF <br/>
+> GO_MF_EXT <br/>
+> MOP <br/>
+> MOP_EXT <br/>
+> NCBITAXON <br/>
+> NCBITAXON_EXT <br/>
+> PR <br/>
+> PR_EXT <br/>
+> SO <br/>
+> SO_EXT <br/>
+> UBERON <br/>
+> UBERON_EXT
+
+The `_EXT` suffix is used to specify the ontology+extension classes should be used for the evaluation.
+Note that the code treats the directory names case-insensitively, so `cl` and `CL` are both valid directory names for storing annotations to be evaluated against the CRAFT CL gold standard.
+
+### Running an evaluation via Docker (recommended)
+Assuming directories for the all document sets to be evaluated are in the following directory: `/local/path/to/system/output/`, and are named appropriately as described above, the following command will evaluate your system output against CRAFT:
+
+> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ccp/craft-eval:3.1.1_0 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)'
+
+Evaluation results will be written to a file in each of the system output directories.
+
+### Running an evaluation using a local installation
+
