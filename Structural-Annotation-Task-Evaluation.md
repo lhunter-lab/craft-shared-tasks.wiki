@@ -10,17 +10,12 @@ Assuming files for the all documents in the CRAFT corpus are in the following di
 > docker run --rm -v /local/path/to/system/output:/files-to-evaluate ccp/craft-eval:3.1.1_0 sh -c 'cd /home/craft/evaluation && boot eval-dependency'
 
 ## Running an Evaluation using a Local Installation
+Assuming all required dependencies are installed on your local system as described [here](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation), the following command will evaluation your system output against CRAFT (when run from the base directory of the the project available in this GitHub repository):
 
-Dependency parse evaluation requires files in the CoNLL-U annotation format. They should be named using the document id conjoined with the `.conllu` suffix, e.g. `1532192.conllu`. The gold standard files are available in the CRAFT v3.1 distribution in `structural-annotation/dependency/conllu`.
+> boot eval-dependency -b /path/to/evaluation/directory -i /path/to/system/output -g /path/to/CRAFT/structural-annotation/dependency/conllx -s /path/to/MaltEval/dist-20141005
 
-Assuming files to be evaluated (one for each document in the CRAFT corpus) are in the following directory: `/path/to/system/output/`, use the following command to evaluate your system's dependency parses against CRAFT:
-
-> cd /path/to/repository/download/evaluation &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  (_Note, this is the directory containing the build.boot file._)
-
-> boot eval-dependency -b /path/to/repository/download -i /path/to/system/output -g /path/to/CRAFT/download/structural-annotation/dependency/conllu -s /path/to/directory/containing/conll18_ud_eval.py
-
-
-
-
-
-> boot eval-dependency -b /Users/bill/Dropbox/work/projects/craft-shared-task-2019/craft-st-eval-platform.git/evaluation -i /Users/bill/Dropbox/work/projects/craft-shared-task-2019/sample-test-data/dependency -g /Users/bill/Dropbox/work/projects/craft-shared-task-2019/CRAFT.bill.git/structural-annotation/dependency/conllx -s /Users/bill/Dropbox/work/projects/craft-shared-task-2019/sa-task/malt-eval/dist-20141005
+where:
+* `/path/to/evaluation/directory` is the local path to the `evaluation/` directory of the project in this very repository
+* `/path/to/CRAFT` is the path to the CRAFT distribution base directory
+* `/path/to/system/output` is the path to the directory containing dependency parse files (one for each document) in the CoNLL-X file format that were produced by the system being evaluated.
+* `/path/to/MaltEval/dist-20141005` is the path to the distribution directory of the MaltEval tool. The directory is named `dist-20141005`.
