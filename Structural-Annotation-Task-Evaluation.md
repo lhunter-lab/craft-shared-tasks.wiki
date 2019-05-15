@@ -5,11 +5,9 @@ The Structural Annotation evaluation takes dependency parse files in the CoNLL-X
 The evaluation platform expects a single directory containing one CoNLL-X file per document. Files must use the same identifier as used by the source text file. For example, the dependency parse file derived from 11532192.txt should be named 11532192.conll.
 
 ## Running an Evaluation via Docker (Recommended)
+Assuming files for the all documents in the CRAFT corpus are in the following directory: `/local/path/to/system/output/`, use the following command to evaluate your system against CRAFT:
 
-SA Task evaluation requires files in the CoNLL-X annotation format. Assuming files for the all documents in the CRAFT corpus are in the following directory: `/local/path/to/system/output/`, use the following command to evaluate your system against CRAFT:
-
-> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ccp/craft-eval:3.1.1_0 sh -c 'boot eval-dependency-parses'
-
+> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ccp/craft-eval:3.1.1_0 sh -c 'cd /home/craft/evaluation && boot eval-dependency'
 
 ## Running an Evaluation using a Local Installation
 
