@@ -11,14 +11,18 @@ Once Docker is installed, you can evaluate your system output using the commands
 ### Expected Input Format
 CA Task evaluation requires files in the BioNLP stand-off annotation format. The evaluation code assumes that ontology concepts are stated as the annotation type, and are not connected to an annotation using the 'Normalization' N lines. e.g. an annotation for the CL concept for 'rod photoreceptors' should look like the following:
 > T3      CL:0000604 30862 30865;30875 30889      rod ... photoreceptors
+
 Note, that the example above is a discontinuous annotation comprised of two separate spans.
 
 ### Expected Directory Structure
 For this task, annotations will be evaluated on a per-ontology basis, and files should be organized in directories named by the ontology for which they use. For example, submitting the following directory structure (rooted in the `concept_system_output/` directory) to the evaluation platform would result in evaluations of annotations for the CL, CL_EXT, and UBERON ontologies:
 
 > concept_system_output/
+
 > concept_system_output/cl
+
 > concept_system_output/cl_ext
+
 > concept_system_output/UBERON
 
 The ontology keys, i.e. the names of the directories, must use one of the following:
