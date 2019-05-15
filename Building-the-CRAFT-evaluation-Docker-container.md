@@ -9,3 +9,4 @@ To build the CRAFT evaluation Docker container:
 2. Unpack the repository downloaded (if necessary), then execute the following commands to build the container:
 > cd /path/to/repository/download/  &nbsp;&nbsp;&nbsp;  (_Note, this is the directory containing the Dockerfile file._) <br/>
 > docker build -t ccp/craft-eval:3.1.1_0 .
+3. Once the container has successfully built, follow instructions for evaluation using the Docker container [here](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Docker-(Recommended-Method)). 
