@@ -2,7 +2,7 @@
 **NOTE: Evaluation using extension classes is still under development. While the code will evaluate annotations using the extension classes, you will see many warnings indicating that some annotations have been excluded. Proper handling of the extension classes will be released in a future update.**
 
 ### Expected Input Format
-CA Task evaluation requires files in the BioNLP stand-off annotation format. The evaluation code assumes that ontology concepts are stated as the annotation type, and are not connected to an annotation using the 'Normalization' N lines. e.g. an annotation for the CL concept for 'rod photoreceptors' (`CL:0000604`) should look like the following:
+CA Task evaluation requires files in the [BioNLP stand-off annotation format](http://www.google.com/url?q=http%3A%2F%2F2013.bionlp-st.org%2Ffile-formats&sa=D&sntz=1&usg=AFQjCNF4fkJNNYTAAL8tpPi88YQ5Pp3XHg). The evaluation code assumes that ontology concepts are stated as the annotation type, and are not connected to an annotation using the 'Normalization' N lines. e.g. an annotation for the CL concept for 'rod photoreceptors' (`CL:0000604`) should look like the following:
 > T3      CL:0000604 30862 30865;30875 30889      rod ... photoreceptors
 
 Note, that the example above is a discontinuous annotation comprised of two separate spans.
