@@ -3,7 +3,7 @@
 
 ### Expected Input Format
 CA Task evaluation requires files in the [BioNLP stand-off annotation format](http://www.google.com/url?q=http%3A%2F%2F2013.bionlp-st.org%2Ffile-formats&sa=D&sntz=1&usg=AFQjCNF4fkJNNYTAAL8tpPi88YQ5Pp3XHg). The evaluation code assumes that ontology concepts are stated as the annotation type, and are not connected to an annotation using the 'Normalization' N lines. e.g. an annotation for the CL concept for 'rod photoreceptors' (`CL:0000604`) should look like the following:
-> T3      CL:0000604 30862 30865;30875 30889      rod ... photoreceptors
+> T3 &nbsp;&nbsp;&nbsp;&nbsp; CL:0000604 30862 30865;30875 30889 &nbsp;&nbsp;&nbsp;&nbsp; rod ... photoreceptors
 
 Note, that the example above is a discontinuous annotation comprised of two separate spans.
 
@@ -48,4 +48,9 @@ Assuming directories for the all document sets to be evaluated are in the follow
 Evaluation results will be written to a file in each of the system output directories.
 
 ### Running an evaluation using a local installation
+Assuming all required dependencies are installed on your local system as described [here](), the following command will evaluation your system output against CRAFT:
+
+
+
+Evaluation results will be written to a file in each of the system output directories.
 
