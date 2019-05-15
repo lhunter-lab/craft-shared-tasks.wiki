@@ -38,7 +38,7 @@ The ontology keys, i.e. the names of the directories, must be one of the followi
 > UBERON_EXT
 
 The `_EXT` suffix is used to specify the ontology+extension classes should be used for the evaluation.
-Note that the code treats the directory names case-insensitively, so `cl` and `CL` are both valid directory names for storing annotations to be evaluated against the CRAFT CL gold standard.
+Note that the code treats the directory names case-insensitively, so `cl` and `CL` are both valid directory names for storing annotations to be evaluated against the CRAFT CL gold standard. Files must use the same identifier as used by the source text file. For example, a concept annotation file derived from 11532192.txt should be named 11532192.bionlp.
 
 ### Running an evaluation via Docker (recommended)
 Assuming directories for the all document sets to be evaluated are in the following directory: `/local/path/to/system/output/`, and are named appropriately as described above, the following command will evaluate your system output against CRAFT:
