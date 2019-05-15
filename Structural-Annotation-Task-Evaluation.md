@@ -1,8 +1,8 @@
 ## Expected Input Format
-
+The Structural Annotation evaluation takes dependency parse files in the CoNLL-X file format as input. The file format is described in detail in [Buchholz and Marsi, 2006](https://dl.acm.org/citation.cfm?id=1596305), and is the same format used to represent dependency parses in the CRAFT distribution. See examples [here](https://github.com/UCDenver-ccp/CRAFT/tree/master/structural-annotation/dependency/conllx).
 
 ## Expected Directory Structure
-
+The evaluation platform expects a single directory containing one CoNLL-X file per document. Files must use the same identifier as used by the source text file. For example, the dependency parse file derived from 11532192.txt should be named 11532192.conll.
 
 ## Running an Evaluation via Docker (Recommended)
 
