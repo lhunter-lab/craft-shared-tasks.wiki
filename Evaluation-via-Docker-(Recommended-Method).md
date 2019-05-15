@@ -4,6 +4,7 @@ Evaluating your system output using the pre-built Docker container is the recomm
 
 ## System requirements
 * [Install Docker](https://www.docker.com/get-started)
+* 5 GB RAM is required for the Concept Annotation evaluations
 
 Once Docker is installed, you can evaluate your system output using the commands detailed below. The Docker container installed with the evaluation tools will be downloaded from [DockerHub]() the first time any of those commands are invoked.
 
@@ -11,9 +12,7 @@ Once Docker is installed, you can evaluate your system output using the commands
 See [Concept Annotation Task Evaluation](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Concept-Annotation-Task-Evaluation)
 
 ## Evaluation of the Structural Annotation Task
-SA Task evaluation requires files in the CoNLL annotation format. Assuming files for the all documents in the CRAFT corpus are in the following directory: `/local/path/to/system/output/`, use the following command to evaluate your system against CRAFT:
-
-> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ccp/craft-eval:3.1.1_0 sh -c 'boot eval-dependency-parses'
+See [Structural Annotation Task Evaluation](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Structural-Annotation-Task-Evaluation)
 
 ## Evaluation of the Coreference Resolution Task
 CR Task evaluation requires files in the CoNLL-Coref 2011/12 annotation format. Assuming files for the all documents in the CRAFT corpus are in the following directory: `/local/path/to/system/output/`, use the following command to evaluate your system against CRAFT:
