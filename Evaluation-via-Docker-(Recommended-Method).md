@@ -6,7 +6,7 @@ Evaluating your system output using the pre-built Docker container is the recomm
 * [Install Docker](https://www.docker.com/get-started)
 * 5 GB RAM is required for the Concept Annotation evaluations
 
-Once Docker is installed, you can evaluate your system output using the commands detailed below. The Docker container installed with the evaluation tools will be downloaded from [DockerHub]() the first time any of those commands are invoked.
+Once Docker is installed, you can evaluate your system output using the commands detailed below. The Docker container installed with the evaluation tools will be downloaded from [DockerHub](https://hub.docker.com/r/ucdenverccp/craft-eval) the first time any of those commands are invoked.
 
 ## Evaluation of the Concept Annotation Task
 See [Concept Annotation Task Evaluation](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Concept-Annotation-Task-Evaluation)
