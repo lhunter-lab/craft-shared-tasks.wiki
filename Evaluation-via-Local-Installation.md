@@ -7,6 +7,8 @@ The local installation and execution of the evaluation scripts is not recommende
  * 5 GB RAM is required for the Concept Annotation evaluations
  * Make sure you have Java >= 8.0
  * Install [Clojure Boot](https://github.com/boot-clj/boot#install)
+ * Python v2
+ * Perl
 
 ### Specific requirements for the Concept Annotation Task
  * Build the BioNLP formatted files to be used as the gold standard annotations
