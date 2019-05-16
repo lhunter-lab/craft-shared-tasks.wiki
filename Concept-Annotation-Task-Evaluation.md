@@ -48,7 +48,7 @@ Assuming directories for the all document sets to be evaluated are in the follow
 Evaluation results will be written to a file in each of the system output directories.
 
 ### Running an evaluation using a local installation
-Assuming all required dependencies are installed on your local system as described [here](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation), the following command will evaluation your system output against CRAFT (when run from the base directory of the the project available in this GitHub repository):
+Assuming all required dependencies are installed on your local system as described [here](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation), the following command will evaluate your system output against CRAFT (when run from the base directory of the the project available in this GitHub repository):
 
 > boot javac eval-concept-annotations -c /path/to/CRAFT -g /path/to/gold/standard/bionlp/base/directory -i /path/to/system/output/bionlp/base/directory
 
