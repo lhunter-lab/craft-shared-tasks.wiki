@@ -5,6 +5,8 @@ The local installation and execution of the evaluation scripts is not recommende
 > git clone https://github.com/UCDenver-ccp/craft-shared-tasks.git
  * Install the [CRAFT Corpus v3.1.1](https://github.com/UCDenver-ccp/CRAFT/releases/tag/v3.1.1)
  * 5 GB RAM is required for the Concept Annotation evaluations
+ * Make sure you have Java >= 8.0
+ * Install [Clojure Boot](https://github.com/boot-clj/boot#install)
 
 ### Specific requirements for the Concept Annotation Task
  * Build the BioNLP formatted files to be used as the gold standard annotations
