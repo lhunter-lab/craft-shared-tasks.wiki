@@ -45,7 +45,7 @@ Assuming directories for the all document sets to be evaluated are in the follow
 
 > docker run --rm -v /local/path/to/system/output:/files-to-evaluate ucdenverccp/craft-eval:3.1.1_0 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)'
 
-Evaluation results will be written to a file in each of the system output directories.
+Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.**
 
 ### Running an evaluation using a local installation
 Assuming all required dependencies are installed on your local system as described [here](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation), the following command will evaluate your system output against CRAFT (when run from the base directory of the the project available in this GitHub repository):
