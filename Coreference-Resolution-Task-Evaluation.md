@@ -71,4 +71,6 @@ where:
 * `/path/to/gold/conllcoref2011-12/files` is the path to the directory of gold standard CoNLL Coreference 2011/12 formatted files. These files were created as part of the [local installation procedure](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation) for this task.
 * `/path/to/coreference/scoring/github/repo` is the path to the scoring code which can be found in a GitHub project that was downloaded as part of the [local installation procedure](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation) for this task.
 
+Evaluation results will be written to a file in each of the system output directories.
+
 
