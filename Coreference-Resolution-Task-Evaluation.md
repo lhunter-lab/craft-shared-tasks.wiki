@@ -68,3 +68,5 @@ where:
 * `/path/to/system/output` is the path to the directory containing coreference annotation files (one for each document) in the CoNLL 2011/12 coreference file format that were produced by the system being evaluated.
 * `/path/to/gold/conllcoref2011-12/files` is the path to the directory of gold standard CoNLL Coreference 2011/12 formatted files. These files were created as part of the [local installation procedure](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation) for this task.
 * `/path/to/coreference/scoring/github/repo` is the path to the scoring code which can be found in a GitHub project that was downloaded as part of the [local installation procedure](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation) for this task.
+
+Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.**
