@@ -1,11 +1,12 @@
 
-**NOTE: Evaluation using extension classes is still under development. While the code will evaluate annotations using the extension classes, you will see many warnings indicating that some annotations have been excluded. Proper handling of the extension classes will be released in a future update.**
-
 ### Expected Input Format
 CA Task evaluation requires files in the [BioNLP stand-off annotation format](http://www.google.com/url?q=http%3A%2F%2F2013.bionlp-st.org%2Ffile-formats&sa=D&sntz=1&usg=AFQjCNF4fkJNNYTAAL8tpPi88YQ5Pp3XHg). The evaluation code assumes that ontology concepts are stated as the annotation type, and are not connected to an annotation using the 'Normalization' N lines. e.g. an annotation for the CL concept for 'rod photoreceptors' (`CL:0000604`) should look like the following:
 > T3 &nbsp;&nbsp;&nbsp;&nbsp; CL:0000604 30862 30865;30875 30889 &nbsp;&nbsp;&nbsp;&nbsp; rod ... photoreceptors
 
 Note, that the example above is a discontinuous annotation comprised of two separate spans.
+
+### Evaluating the extension class annotations
+The CRAFT corpus contains some supplementary resources which may be beneficial, in particular, when evaluating using the extension class annotations. Please see information detailing these supplementary resources [here](https://sites.google.com/view/craft-shared-task-2019/craft-ca/craft-ca-additional-resources).
 
 ### Expected Directory Structure
 For this task, annotations will be evaluated on a per-ontology basis, and files should be organized in directories named by the ontology for which they use. For example, submitting the following directory structure (rooted in the `concept_system_output/` directory) to the evaluation platform would result in evaluations of annotations for the CL, CL_EXT, and UBERON ontologies:
@@ -43,7 +44,7 @@ Note that the code treats the directory names case-insensitively, so `cl` and `C
 ### Running an evaluation via Docker (recommended)
 Assuming directories for the all document sets to be evaluated are in the following directory: `/local/path/to/system/output/`, and are named appropriately as described above, the following command will evaluate your system output against CRAFT:
 
-> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ucdenverccp/craft-eval:3.1.1_0 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)'
+> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ucdenverccp/craft-eval:3.1.2_0 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)
 
 Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.**
 
