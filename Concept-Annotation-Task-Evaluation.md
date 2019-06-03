@@ -49,6 +49,34 @@ Assuming directories for the all document sets to be evaluated are in the follow
 Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.**
 
 ### Running an evaluation using a local installation
+#### Generate the gold standard files in the BioNLP format
+The first step to running an evaluation using your local installation is to generate the concept annotation files to be used as the gold standard. The evaluation platform requires these files to use the BioNLP format, and the CRAFT distribution is capable of generating these files. To generate them, use the following command (again, from base directory of the CRAFT distribution, not from the Boot script in this project):
+
+> boot concept -t CHEBI convert -b -o /path/to/gold-standard/bionlp/chebi \
+boot concept -t CHEBI -x convert -b -o /path/to/gold-standard/bionlp/chebi_ext \
+boot concept -t CL convert -b -o /path/to/gold-standard/bionlp/cl \
+boot concept -t CL -x convert -b -o /path/to/gold-standard/bionlp/cl_ext \
+boot concept -t GO_BP convert -b -o /path/to/gold-standard/bionlp/go_bp \
+boot concept -t GO_BP -x convert -b -o /path/to/gold-standard/bionlp/go_bp_ext \
+boot concept -t GO_CC convert -b -o /path/to/gold-standard/bionlp/go_cc \
+boot concept -t GO_CC -x convert -b -o /path/to/gold-standard/bionlp/go_cc_ext \
+boot concept -t GO_MF convert -b -o /path/to/gold-standard/bionlp/go_mf \
+boot concept -t GO_MF -x convert -b -o /path/to/gold-standard/bionlp/go_mf_ext \
+boot concept -t MOP convert -b -o /path/to/gold-standard/bionlp/mop \
+boot concept -t MOP -x convert -b -o /path/to/gold-standard/bionlp/mop_ext \
+boot concept -t NCBITaxon convert -b -o /path/to/gold-standard/bionlp/ncbitaxon \
+boot concept -t NCBITaxon -x convert -b -o /path/to/gold-standard/bionlp/ncbitaxon_ext \
+boot concept -t PR convert -b -o /path/to/gold-standard/bionlp/pr \
+boot concept -t PR -x convert -b -o /path/to/gold-standard/bionlp/pr_ext \
+boot concept -t SO convert -b -o /path/to/gold-standard/bionlp/so \
+boot concept -t SO -x convert -b -o /path/to/gold-standard/bionlp/so_ext \
+boot concept -t UBERON convert -b -o /path/to/gold-standard/bionlp/uberon \
+boot concept -t UBERON -x convert -b -o /path/to/gold-standard/bionlp/uberon_ext
+
+where:
+* `/path/to/gold-standard/` is the local (absolute) path where you would like the gold standard BioNLP-formatted files to be located
+
+#### Evaluate your system output
 Assuming all required dependencies are installed on your local system as described [here](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Local-Installation), the following command will evaluate your system output against CRAFT (when run from the base directory of the the project available in this GitHub repository):
 
 > boot javac eval-concept-annotations -c /path/to/CRAFT -g /path/to/gold/standard/bionlp/base/directory -i /path/to/system/output/bionlp/base/directory
