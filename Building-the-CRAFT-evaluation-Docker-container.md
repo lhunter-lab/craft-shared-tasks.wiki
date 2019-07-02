@@ -8,5 +8,5 @@ To build the CRAFT evaluation Docker container:
 1. Download a [stable release of this repository](https://github.com/UCDenver-ccp/craft-shared-tasks/releases) or clone this repository to get the most up-to-date version. If participating in the CRAFT Shared Tasks, please download the [v3.1.1_0 release](https://github.com/UCDenver-ccp/craft-shared-tasks/releases/tag/v3.1.1_0). Note the version number listed before the underscore for each release indicates the version of the CRAFT corpus that is included in the container.
 2. Unpack the repository downloaded (if necessary), then execute the following commands to build the container:
 > cd /path/to/repository/download/  &nbsp;&nbsp;&nbsp;  (_Note, this is the directory containing the Dockerfile file._) <br/>
-> docker build -t ccp/craft-eval:3.1.1_0 .
+> docker build -t ucdenverccp/craft-eval:3.1.3_0 .
 3. Once the container has successfully built, follow instructions for evaluation using the Docker container [here](https://github.com/UCDenver-ccp/craft-shared-tasks/wiki/Evaluation-via-Docker-(Recommended-Method)). 
