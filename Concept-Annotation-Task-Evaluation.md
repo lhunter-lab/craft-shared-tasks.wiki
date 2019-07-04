@@ -44,7 +44,7 @@ Note that the code treats the directory names case-insensitively, so `cl` and `C
 ### Running an evaluation via Docker (recommended)
 Assuming directories for the all document sets to be evaluated are in the following directory: `/local/path/to/system/output/`, and are named appropriately as described above, the following command will evaluate your system output against CRAFT:
 
-> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ucdenverccp/craft-eval:3.1.2_0 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)
+> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ucdenverccp/craft-eval:3.1.3_0.1.2 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)
 
 Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.**
 
