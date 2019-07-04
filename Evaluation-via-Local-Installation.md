@@ -3,7 +3,7 @@ The local installation and execution of the evaluation scripts is not recommende
 # System Requirements
  * Install this GitHub repository
 > git clone https://github.com/UCDenver-ccp/craft-shared-tasks.git
- * Install the [CRAFT Corpus v3.1.1](https://github.com/UCDenver-ccp/CRAFT/releases/tag/v3.1.1)
+ * Install the [CRAFT Corpus v3.1.3](https://github.com/UCDenver-ccp/CRAFT/releases/tag/v3.1.3)
  * 5 GB RAM is required for the Concept Annotation evaluations
  * Make sure you have Java >= 8.0
  * Install [Clojure Boot](https://github.com/boot-clj/boot#install)
@@ -35,10 +35,8 @@ The local installation and execution of the evaluation scripts is not recommende
     boot concept -t UBERON -x convert -b -o /home/craft/eval-data/concept/bionlp/uberon_ext
 
 ### Specific requirements for the Structural Annotation Task
-* Install the MaltEval tool
-> wget --no-check-certificate 'https://docs.google.com/uc?export=download&id=0B1KaZVnBJE8_QnhqNE52T2FZWVE' -O MaltEval-dist.zip \
-    unzip MaltEval-dist.zip
-* Copy evaluation/dependency/scripts/malt-eval-config.xml to the `[MALT_EVAL_DIRECTORY]/dist-20141005/` directory
+* Install CoNLL 2018 universal dependency parse evaluation software
+> wget http://universaldependencies.org/conll18/conll18_ud_eval.py
 
 ### Specific requirements for the Coreference Resolution Task
 * Build the CoNLL 2011/12 formatted gold standard coreference files. 
