@@ -44,9 +44,22 @@ Note that the code treats the directory names case-insensitively, so `cl` and `C
 ### Running an evaluation via Docker (recommended)
 Assuming directories for the all document sets to be evaluated are in the following directory: `/local/path/to/system/output/`, and are named appropriately as described above, the following command will evaluate your system output against CRAFT:
 
-> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ucdenverccp/craft-eval:3.1.3_0.1.2 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)
+> docker run --rm -v /local/path/to/system/output:/files-to-evaluate ucdenverccp/craft-eval:3.1.3_0.1.2 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations)'
 
 Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.**
+
+### Sanity checking your results by self-evaluation via Docker
+CRAFT Shared Task participants have been asked to validate their results prior to result submission by evaluating their results against themselves. This section demonstrates how to do that using the available Docker container.
+
+Required directories:
+* `/local/path/to/system/output/` - path to the system output files (your result submission)
+* `/local/path/to/corpus/distribution/` - path to the base directory of the corpus distribution. In the case of the CRAFT shared task evaluation, this should be the base directory of the [test data project](https://github.com/UCDenver-ccp/craft-st-2019). For the CA task, this directory must have an `articles/txt/` directory containing the plain text versions of the corpus documents and a `concept-annotation` directory containing the relevant ontology files organized in the same structure as the [CRAFT corpus](https://github.com/UCDenver-ccp/CRAFT/tree/master/concept-annotation).
+
+To run the self-evaluation:
+
+> docker run --rm -v /local/path/to/system/output:/files-to-evaluate -v /local/path/to/corpus/distribution:/corpus-distribution ucdenverccp/craft-eval:3.1.3_0.1.2 sh -c '(cd /home/craft/evaluation && boot javac eval-concept-annotations -c /corpus-distribution -i /files-to-evaluate -g /files-to-evaluate)'
+
+Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.** Check to ensure that the evaluation completed successfully, and that F-score is 1.0 prior to submitting your results.
 
 ### Running an evaluation using a local installation
 #### Generate the gold standard files in the BioNLP format
