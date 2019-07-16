@@ -48,7 +48,7 @@ Assuming directories for the all document sets to be evaluated are in the follow
 
 Evaluation results will be written to a file in each of the system output directories. **Note: The Docker container cannot write to an encrypted filesystem, however, so please make sure `/local/path/to/system/output` references a directory that is not encrypted.**
 
-### Sanity checking your results by self-evaluation via Docker
+## Sanity checking your results by self-evaluation via Docker
 CRAFT Shared Task participants have been asked to validate their results prior to result submission by evaluating their results against themselves. This section demonstrates how to do that using the available Docker container.
 
 Required directories:
