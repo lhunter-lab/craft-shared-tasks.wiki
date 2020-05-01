@@ -1,3 +1,7 @@
+## Docker image version
+Please see the [README](https://github.com/UCDenver-ccp/craft-shared-tasks/blob/master/README.md) for information on which Docker image `[VERSION]` to use.
+
+## Evaluation
 Evaluating your system output using the pre-built Docker container is the recommended approach as the Docker container has all dependencies installed, including the CRAFT corpus. 
 
 **For those of you using a Windows system, use of the Docker container is highly encouraged as the evaluation tools have not been tested on Windows.**
