@@ -1,3 +1,4 @@
+# Docker image version
 Please see the [README](https://github.com/UCDenver-ccp/craft-shared-tasks/blob/master/README.md) for information on which Docker image `[VERSION]` to use.
 
 # Expected Input Format
