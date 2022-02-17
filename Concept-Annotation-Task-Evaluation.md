@@ -29,6 +29,8 @@ The ontology keys, i.e. the names of the directories, must be one of the followi
 > GO_CC_EXT <br/>
 > GO_MF <br/>
 > GO_MF_EXT <br/>
+> MONDO <br/>
+> MONDO_EXT <br/>
 > MOP <br/>
 > MOP_EXT <br/>
 > NCBITAXON <br/>
@@ -40,7 +42,8 @@ The ontology keys, i.e. the names of the directories, must be one of the followi
 > UBERON <br/>
 > UBERON_EXT
 
-The `_EXT` suffix is used to specify the ontology+extension classes should be used for the evaluation.
+The `_EXT` suffix is used to specify the ontology+extension classes should be used for the evaluation, except for MONDO. For MONDO, there are no extension class annotations. In the case of MONDO, the `_EXT` suffix is used to specify the `MONDO_with_genotype_annotations` annotation set. Without the `_EXT` suffix, `MONDO` by default will make use of the `MONDO_without_genotype_annotations` annotation set.
+
 Note that the code treats the directory names case-insensitively, so `cl` and `CL` are both valid directory names for storing annotations to be evaluated against the CRAFT CL gold standard. Files must use the same identifier as used by the source text file. For example, a concept annotation file derived from 11532192.txt should be named 11532192.bionlp.
 
 ### Running an evaluation via Docker (recommended)
@@ -77,6 +80,8 @@ boot concept -t GO_CC convert -b -o /path/to/gold-standard/bionlp/go_cc \
 boot concept -t GO_CC -x convert -b -o /path/to/gold-standard/bionlp/go_cc_ext \
 boot concept -t GO_MF convert -b -o /path/to/gold-standard/bionlp/go_mf \
 boot concept -t GO_MF -x convert -b -o /path/to/gold-standard/bionlp/go_mf_ext \
+boot concept -t MONDO convert -b -o /path/to/gold-standard/bionlp/mondo \
+boot concept -t MONDO -x convert -b -o /path/to/gold-standard/bionlp/mondo_ext \
 boot concept -t MOP convert -b -o /path/to/gold-standard/bionlp/mop \
 boot concept -t MOP -x convert -b -o /path/to/gold-standard/bionlp/mop_ext \
 boot concept -t NCBITaxon convert -b -o /path/to/gold-standard/bionlp/ncbitaxon \
