@@ -29,8 +29,8 @@ The ontology keys, i.e. the names of the directories, must be one of the followi
 > GO_CC_EXT <br/>
 > GO_MF <br/>
 > GO_MF_EXT <br/>
-> MONDO <br/>
-> MONDO_EXT <br/>
+> MONDO_WITHOUT_GENOTYPE_ANNOTATIONS <br/>
+> MONDO_WITH_GENOTYPE_ANNOTATIONS <br/>
 > MOP <br/>
 > MOP_EXT <br/>
 > NCBITAXON <br/>
@@ -42,7 +42,7 @@ The ontology keys, i.e. the names of the directories, must be one of the followi
 > UBERON <br/>
 > UBERON_EXT
 
-The `_EXT` suffix is used to specify the ontology+extension classes should be used for the evaluation, except for MONDO. For MONDO, there are no extension class annotations. In the case of MONDO, the `_EXT` suffix is used to specify the `MONDO_with_genotype_annotations` annotation set. Without the `_EXT` suffix, `MONDO` by default will make use of the `MONDO_without_genotype_annotations` annotation set.
+The `_EXT` suffix is used to specify the ontology+extension classes should be used for the evaluation. Note that MONDO does not have extension class annotations. For MONDO there are two choices, the `MONDO_WITH_GENOTYPE_ANNOTATIONS` and the `MONDO_WITHOUT_GENOTYPE_ANNOTATIONS` annotation sets.
 
 Note that the code treats the directory names case-insensitively, so `cl` and `CL` are both valid directory names for storing annotations to be evaluated against the CRAFT CL gold standard. Files must use the same identifier as used by the source text file. For example, a concept annotation file derived from 11532192.txt should be named 11532192.bionlp.
 
